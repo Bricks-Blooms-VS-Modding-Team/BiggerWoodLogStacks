@@ -1,0 +1,37 @@
+[
+{ 
+	"dependsOn": [{ "modid": "floralzonescosmopolitanregion" }],
+	"file": "floralzonescosmopolitanregion:blocktypes/wood/mangrovetrunk.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonescosmopolitanregion" }],
+	"file": "floralzonescosmopolitanregion:blocktypes/wood/log-quad.json",
+	"op": "replace",
+	"path": "/maxStackSize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonescosmopolitanregion" }],
+	"file": "floralzonescosmopolitanregion:blocktypes/wood/log-quad-corner.json",
+	"op": "replace",
+	"path": "/maxStackSize", 
+	"value": 64
+ },
+ {
+	"dependsOn": [{ "modid": "floralzonescosmopolitanregion" }],
+	"file": "floralzonescosmopolitanregion:blocktypes/wood/papayastalk.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ },
+ {
+	"dependsOn": [{ "modid": "floralzonescosmopolitanregion" }],
+	"file": "floralzonescosmopolitanregion:blocktypes/wood/thintrunk.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ }
+]

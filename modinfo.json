@@ -1,0 +1,13 @@
+{
+  "type": "content",
+  "modid": "woodlogstack64",
+  "name": "Bigger Wood Log Stacks (x64)",
+  "authors": [
+    "Sadi"
+  ],
+  "description": "Increases stacksize of all wood logs to 64. Now with FloralZones + Biodoversity support",
+  "version": "1.5.0",
+  "Side": "Universal",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true
+}

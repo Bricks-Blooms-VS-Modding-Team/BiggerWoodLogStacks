@@ -1,0 +1,37 @@
+[
+{ 
+	"dependsOn": [{ "modid": "floralzonesmediterraneanregion" }],
+	"file": "floralzonesmediterraneanregion:blocktypes/wood/woodtyped/log.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonesmediterraneanregion" }],
+	"file": "floralzonesmediterraneanregion:blocktypes/wood/woodtyped/log-debarked.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonesmediterraneanregion" }],
+	"file": "floralzonesmediterraneanregion:blocktypes/wood/woodtyped/log-quad.json",
+	"op": "replace",
+	"path": "/maxStackSize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonesmediterraneanregion" }],
+	"file": "floralzonesmediterraneanregion:blocktypes/wood/woodtyped/log-quad-corner.json",
+	"op": "replace",
+	"path": "/maxStackSize", 
+	"value": 64
+ },
+ { 
+	"dependsOn": [{ "modid": "floralzonesmediterraneanregion" }],
+	"file": "floralzonesmediterraneanregion:blocktypes/wood/woodtyped/thintrunk.json",
+	"op": "replace",
+	"path": "/maxstacksize", 
+	"value": 64
+ }
+ ]
